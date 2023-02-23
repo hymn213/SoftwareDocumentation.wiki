@@ -1,7 +1,7 @@
 # Table of Contents
 1.[Title](#my-Title)
 
-2.[Subtitle](#my-Subtitle)
+2.[Subtitle](#note03)
 
 # Heading01
 
@@ -14,7 +14,7 @@ Testing text!
 
 ## Heading02
 
-### Heading03
+### Note03
 
 Welcome to the SoftwareDocumentation wiki!
 
