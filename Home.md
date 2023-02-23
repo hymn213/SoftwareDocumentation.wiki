@@ -13,5 +13,4 @@ Testing text!
 
 Welcome to the SoftwareDocumentation wiki!
 
-[google.com]
-(mailto:sarunc4@gmail.com)
+Contact: [hymnboy1@gmail.com](mailto:hymnboy1@gmail.com)
